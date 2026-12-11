@@ -1,0 +1,20 @@
+<?xml version="1.0"?>
+<flowgorithm fileversion="4.2">
+    <attributes>
+        <attribute name="name" value="&#1064;&#1072;&#1075;2  &#1054;&#1089;&#1085;&#1086;&#1074;&#1085;&#1086;&#1081; &#1088;&#1072;&#1089;&#1095;&#1077;&#1090;"/>
+        <attribute name="authors" value="Rustamov-Alijon"/>
+        <attribute name="about" value=""/>
+        <attribute name="saved" value="2026-12-11 10:31:35 "/>
+        <attribute name="created" value="UnVzdGFtb3YtQWxpam9uO1BDLTAxOzIwMjYtMTItMTE7IjEwOjIxOjE2ICI7Mjk4NQ=="/>
+        <attribute name="edited" value="UnVzdGFtb3YtQWxpam9uO1BDLTAxOzIwMjYtMTItMTE7IjEwOjMxOjM1ICI7MTszMDk1"/>
+    </attributes>
+    <function name="Main" type="None" variable="">
+        <parameters/>
+        <body>
+            <output expression="&quot;&#1050;&#1072;&#1082;&#1086;&#1081; &#1087;&#1072;&#1088;&#1086;&#1083;&#1100; &#1073;&#1077;&#1079;&#1086;&#1087;&#1072;&#1089;&#1085;&#1077;&#1077;? 1 - 1234 , 2 - Kot!Mars_2026# ,3 - &#1080;&#1084;&#1103; &#1080; &#1075;&#1086;&#1076; &#1088;&#1086;&#1078;&#1076;&#1077;&#1085;&#1080;&#1103;&quot;" newline="True"/>
+            <declare name="answer1" type="Integer" array="False" size=""/>
+            <input variable="answer1"/>
+            <output expression="&quot;&#1084;&#1086;&#1083;&#1086;&#1076;&#1077;&#1094;&quot;" newline="True"/>
+        </body>
+    </function>
+</flowgorithm>
