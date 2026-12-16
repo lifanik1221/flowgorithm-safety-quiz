@@ -4,9 +4,10 @@
         <attribute name="name" value="&#1064;2 &#1086;&#1089;&#1085;&#1086;&#1074;&#1085;&#1086;&#1081; &#1088;&#1072;&#1089;&#1095;&#1077;&#1090;"/>
         <attribute name="authors" value="free-882cf9de"/>
         <attribute name="about" value=""/>
-        <attribute name="saved" value="2026-12-13 11:09:34 "/>
+        <attribute name="saved" value="2026-12-16 09:57:19 "/>
         <attribute name="created" value="ZnJlZS04ODJjZjlkZTtQQy0wMTsyMDI2LTEyLTEzOyIwOTozMDo1MSAiOzI1NjM="/>
         <attribute name="edited" value="ZnJlZS04ODJjZjlkZTtQQy0wMTsyMDI2LTEyLTEzOyIxMTowOTozNCAiOzM7MjY3Mw=="/>
+        <attribute name="edited" value="UnVzdGFtb3YtQWxpam9uO1BDLTAxOzIwMjYtMTItMTY7IjA5OjU3OjE5ICI7MTszMTE4"/>
     </attributes>
     <function name="Main" type="None" variable="">
         <parameters/>
@@ -65,7 +66,7 @@
                     <assign variable="mistakes" expression="mistakes &amp; &quot; &quot; &amp; 5"/>
                 </else>
             </if>
-            <output expression="&quot;&#1041;&#1072;&#1083;&#1083;&#1086;&#1074;&quot; &amp; score &amp; &quot;&#1048;&#1079; 5&quot;" newline="True"/>
+            <output expression="&quot;&#1041;&#1072;&#1083;&#1083;&#1086;&#1074;.&quot; &amp; score &amp; &quot;&#1048;&#1079; 5&quot;" newline="True"/>
             <if expression="score == 5">
                 <then>
                     <output expression="&quot;&#1054;&#1094;&#1077;&#1085;&#1082;&#1072; 5&quot;" newline="True"/>
